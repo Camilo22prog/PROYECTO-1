@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Robot
+comment1.params=location
+comment1.target=Robot(int)
+comment2.params=
+comment2.target=int\ getLocation()
+comment3.params=m
+comment3.target=void\ move(int)
+comment4.params=
+comment4.target=void\ reset()
+comment5.params=
+comment5.target=java.awt.Color\ getColor()
+numComments=6

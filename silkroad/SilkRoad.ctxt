@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=SilkRoad
+comment1.params=length
+comment1.target=SilkRoad(int)
+comment10.params=
+comment10.target=void\ reboot()
+comment2.params=location\ tenges
+comment2.target=void\ placeStore(int,\ int)
+comment3.params=location
+comment3.target=void\ placeRobot(int)
+comment4.params=
+comment4.target=void\ makeVisible()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+comment6.params=location
+comment6.target=void\ removeStore(int)
+comment7.params=location
+comment7.target=void\ removeRobot(int)
+comment8.params=location\ meters
+comment8.target=void\ moveRobot(int,\ int)
+comment9.params=
+comment9.target=void\ returnRobots()
+numComments=11

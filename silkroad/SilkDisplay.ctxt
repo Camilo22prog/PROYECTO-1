@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=SilkDisplay
+comment1.params=length\ stores\ robots
+comment1.target=SilkDisplay(int,\ java.util.List,\ java.util.List)
+comment10.params=
+comment10.target=void\ dispose()
+comment2.params=
+comment2.target=void\ makeVisible()
+comment3.params=s
+comment3.target=void\ addStore(Store)
+comment4.params=r
+comment4.target=void\ addRobot(Robot)
+comment5.params=s
+comment5.target=void\ removeStore(Store)
+comment6.params=r
+comment6.target=void\ removeRobot(Robot)
+comment7.params=r
+comment7.target=void\ moveRobot(Robot)
+comment8.params=r
+comment8.target=void\ refreshRobot(Robot)
+comment9.params=
+comment9.target=void\ clear()
+numComments=11
